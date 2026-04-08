@@ -95,4 +95,6 @@ NetSend is always run on the morphed player, and NetRecieve is run by the server
 
 GlobalMorph allows modification of morphs on a global scale, much like GlobalProjectile or GlobalNPC.
 
-Each of OnMorph, OnUnmorph, ModifyDrawInfo, and ModifyHitbox can be hooked into through GlobalMorph. All but the final hook are straightforward; if ModifyHitbox initially returns true, ModifyHitbox will run until one of the globals returns false. This allows morph resizing to be forced off.
+Each of OnMorph, OnUnmorph, ModifyDrawInfo, and ModifyHitbox can be hooked into through GlobalMorph. All but the final hook are straightforward.
+
+For ModifyHitbox, if the Morph's own ModifyHitbox initially returns true, all global ModifyHitbox hooks will run until one of the globals returns false. This allows morph resizing to be forced off.
