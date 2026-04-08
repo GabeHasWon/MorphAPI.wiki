@@ -1,1 +1,1 @@
-Welcome to the MorphAPI wiki!
+Hello! Refer to the Usage page for how to use this mod.
