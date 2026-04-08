@@ -1,1 +1,1 @@
-Hello! Refer to the Usage page for how to use this mod.
+Hello! Refer to the [Usage](https://github.com/GabeHasWon/MorphAPI/wiki/Usage) page for how to use this mod.
